@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fasilitas | Universitas Cinta</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #003366;
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            color: white;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #fca311;
+        }
+
+        main {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+        }
+
+        h2 {
+            color: #003366;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            color: #003366;
+            margin-bottom: 10px;
+        }
+
+        .card-content ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media(max-width:768px) {
+
+            header {
+                flex-direction: column;
+            }
+
+            nav ul {
+                flex-direction: column;
+                margin-top: 15px;
+                text-align: center;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            <h1>Universitas Cinta</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li><a href="prodi.html">Program Studi</a></li>
+                <li><a href="fasilitas.html">Fasilitas</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section>
+
+            <h2>Fasilitas Kampus</h2>
+
+            <div class="container">
+
+                <article class="card">
+
+                    <img src="images/perpustakaan.jpg" alt="Perpustakaan">
+
+                    <div class="card-content">
+
+                        <h3>Perpustakaan</h3>
+
+                        <p>
+                            Perpustakaan menyediakan ribuan koleksi buku, jurnal ilmiah,
+                            serta ruang baca yang nyaman untuk menunjang kegiatan belajar mahasiswa.
+                        </p>
+
+                        <ul>
+                            <li>Ruang baca nyaman</li>
+                            <li>Perpustakaan digital</li>
+                            <li>Akses Wi-Fi gratis</li>
+                        </ul>
+
+                    </div>
+
+                </article>
+
+                <article class="card">
+
+                    <img src="images/laboratorium.jpg" alt="Laboratorium Komputer">
+
+                    <div class="card-content">
+
+                        <h3>Laboratorium Komputer</h3>
+
+                        <p>
+                            Laboratorium dilengkapi komputer modern dan perangkat lunak
+                            terbaru untuk mendukung kegiatan praktikum mahasiswa.
+                        </p>
+
+                        <ul>
+                            <li>Komputer spesifikasi tinggi</li>
+                            <li>Internet cepat</li>
+                            <li>Perangkat lunak lengkap</li>
+                        </ul>
+
+                    </div>
+
+                </article>
+
+                <article class="card">
+
+                    <img src="images/lapangan.jpg" alt="Lapangan Olahraga">
+
+                    <div class="card-content">
+
+                        <h3>Lapangan Olahraga</h3>
+
+                        <p>
+                            Sarana olahraga tersedia untuk mendukung kesehatan dan aktivitas
+                            organisasi mahasiswa.
+                        </p>
+
+                        <ul>
+                            <li>Lapangan futsal</li>
+                            <li>Lapangan basket</li>
+                            <li>Lapangan voli</li>
+                        </ul>
+
+                    </div>
+
+                </article>
+
+                <article class="card">
+
+                    <img src="images/kantin.jpg" alt="Kantin Kampus">
+
+                    <div class="card-content">
+
+                        <h3>Kantin Kampus</h3>
+
+                        <p>
+                            Kantin menyediakan berbagai pilihan makanan dan minuman
+                            dengan harga yang terjangkau bagi seluruh civitas akademika.
+                        </p>
+
+                        <ul>
+                            <li>Makanan sehat</li>
+                            <li>Minuman segar</li>
+                            <li>Tempat makan yang bersih</li>
+                        </ul>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>&copy; 2026 Universitas Cinta. Hak Cipta Dilindungi.</p>
